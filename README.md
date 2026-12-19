@@ -1,6 +1,6 @@
 # Github actions prac
 
-##concepts
+## concepts
 
 ## 1.Workflows
 
